@@ -58,6 +58,8 @@ Check our [Project Board](link-to-project-board) for the latest status of tasks 
 https://github.com/fchollet/ARC
 - [Significant previous work]
 https://github.com/top-quarks/ARC-solution
+- [Starters for Ten]
+https://www.kaggle.com/code/michaelhodel/program-synthesis-starter-notebook
 
 - [Related Research Papers]
 https://arxiv.org/abs/2205.11502v2
